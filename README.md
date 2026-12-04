@@ -358,5 +358,3 @@ python3 -m http.server 8000
 ---
 
 <p align="center"><sub>用硅写产品史，用方块写下午。</sub></p>
-
-> （注：部分内容由豆包 AI 生成）
